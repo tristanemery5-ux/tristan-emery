@@ -2,126 +2,157 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tristan Emery | Professional Profile</title>
-  <style>
+  <title>Tristan Emery | Professional Profile</title>  <!-- Google Font -->  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">  <style>
     :root {
-      --bg: #0f1115;
-      --card: #171a21;
-      --text: #e6e8eb;
-      --muted: #a0a4ab;
-      --accent: #4f8cff;
-    }* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-}
+      --bg: #0b0d12;
+      --card: #12151c;
+      --text: #e8ecf1;
+      --muted: #9aa3ad;
+      --accent: #6c8cff;
+      --border: #1c212b;
+    }
 
-body {
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.6;
-  padding: 40px 20px;
-}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
 
-.container {
-  max-width: 900px;
-  margin: 0 auto;
-}
+    body {
+      background: radial-gradient(circle at top, #11151d, #0b0d12);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
 
-header {
-  margin-bottom: 48px;
-}
+    .container {
+      max-width: 880px;
+      margin: auto;
+    }
 
-h1 {
-  font-size: 2.4rem;
-  margin-bottom: 8px;
-}
+    header {
+      margin-bottom: 60px;
+      animation: fadeUp 0.8s ease forwards;
+    }
 
-.subtitle {
-  color: var(--muted);
-  font-size: 1rem;
-}
+    h1 {
+      font-size: 2.6rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+    }
 
-section {
-  background: var(--card);
-  padding: 28px;
-  border-radius: 14px;
-  margin-bottom: 28px;
-}
+    .subtitle {
+      color: var(--muted);
+      margin-top: 6px;
+      font-size: 0.95rem;
+    }
 
-h2 {
-  font-size: 1.3rem;
-  margin-bottom: 14px;
-  color: var(--accent);
-}
+    .intro {
+      margin-top: 20px;
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
 
-p {
-  color: var(--text);
-  margin-bottom: 12px;
-}
+    section {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 16px;
+      margin-bottom: 28px;
+      border: 1px solid var(--border);
+      animation: fadeUp 0.8s ease forwards;
+      animation-delay: 0.2s;
+      opacity: 0;
+    }
 
-ul {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 10px;
-}
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+      color: var(--accent);
+      font-weight: 500;
+    }
 
-li {
-  background: #1f2330;
-  padding: 10px 14px;
-  border-radius: 8px;
-  font-size: 0.95rem;
-}
+    p {
+      margin-bottom: 14px;
+    }
 
-.role {
-  font-weight: 600;
-}
+    ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
 
-.company {
-  color: var(--muted);
-  font-size: 0.95rem;
-  margin-bottom: 10px;
-}
+    li {
+      background: #171b24;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+    }
 
-footer {
-  text-align: center;
-  color: var(--muted);
-  margin-top: 40px;
-  font-size: 0.9rem;
-}
+    .role {
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
 
-a {
-  color: var(--accent);
-  text-decoration: none;
-}
+    .company {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
 
-a:hover {
-  text-decoration: underline;
-}
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
 
-  </style>
-</head>
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(108, 140, 255, 0.3);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 40px;
+      font-size: 0.85rem;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style></head>
 <body>
   <div class="container"><header>
   <h1>Tristan Emery</h1>
   <div class="subtitle">Professional Profile</div>
+  <div class="intro">
+    I work in <strong>customer excellence</strong>, focusing on <strong>order processing and resolving customer issues</strong> with speed, accuracy, and care. Known for reliability, fast turnaround, and clear communication.
+  </div>
 </header>
-
-<section>
-  <p>
-    I work in <strong>customer excellence</strong>, focusing on <strong>order processing and resolving customer issues</strong> with speed, accuracy, and care.
-  </p>
-</section>
 
 <section>
   <h2>Professional Summary</h2>
   <p>
-    I’m a customer-focused professional with experience managing order processing and solving customer problems in fast-moving environments. My work centres on accuracy, clear communication, and practical solutions that improve the customer experience.
+    I’m a customer-focused professional experienced in managing order processing and resolving customer issues in fast-paced environments. I prioritise accuracy, efficiency, and clear communication to ensure a consistent and positive customer experience.
   </p>
   <p>
-    I value consistency, accountability, and doing things right the first time.
+    My approach is grounded in accountability, structured thinking, and continuous improvement.
   </p>
 </section>
 
@@ -131,7 +162,7 @@ a:hover {
     <li>Customer problem resolution</li>
     <li>Order processing & accuracy</li>
     <li>Clear professional communication</li>
-    <li>Process awareness & improvement</li>
+    <li>Process improvement mindset</li>
     <li>Reliability under pressure</li>
   </ul>
 </section>
@@ -141,9 +172,9 @@ a:hover {
   <div class="role">Customer Excellence</div>
   <div class="company">Company Name</div>
   <ul>
-    <li>Process and manage customer orders with a strong focus on accuracy and turnaround time</li>
-    <li>Investigate and resolve customer issues while maintaining a positive experience</li>
-    <li>Act as a reliable link between customers, systems, and internal teams</li>
+    <li>Manage customer orders with a focus on accuracy and turnaround time</li>
+    <li>Resolve customer issues efficiently while maintaining strong relationships</li>
+    <li>Coordinate between internal teams and systems to ensure smooth operations</li>
   </ul>
 </section>
 
@@ -151,7 +182,7 @@ a:hover {
   <h2>Contact</h2>
   <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
   <p>LinkedIn: <a href="#">linkedin.com/in/yourname</a></p>
-  <p>CV: Available on request</p>
+  <a href="#" class="btn">Download CV</a>
 </section>
 
 <footer>
